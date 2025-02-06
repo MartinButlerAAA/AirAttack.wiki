@@ -1,4 +1,4 @@
-The Air Attack game is a port from Scratch [Air Attack](https://scratch.mit.edu/projects/378339018/). The game re-uses a lot of code from [PacMan-ishU](https://github.com/MartinButlerAAA/PacMan-ishU). I did however learn a something while doing this game.
+The Air Attack game is a port from Scratch [Air Attack](https://scratch.mit.edu/projects/378339018/). The game re-uses a lot of code from [PacMan-ishU](https://github.com/MartinButlerAAA/PacMan-ishU), which has a [Wiki](https://github.com/MartinButlerAAA/PacMan-ishU/Wiki). I did however learn a something while doing this game.
 
 The coreinit/time.h can be used to access the internal time. OSTicksToMicroseconds(OSGetTick()) can be used to get the time in microseconds. Using these APIs I was able to measure the time my processing was taking, to adjust the time delay passed in to OSSleepTicks(OSMillisecondsToTicks(del)).
 
