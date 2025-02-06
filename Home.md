@@ -1,1 +1,1 @@
-The Air Attack game is a port from Scratch 
+The Air Attack game is a port from Scratch [Air Attack](https://scratch.mit.edu/projects/378339018/). That heavily re-uses code from 
