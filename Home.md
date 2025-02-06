@@ -6,13 +6,6 @@ I set the delay to be 68ms (4 times the period of the 60Hz TV update). I reduced
 
 The game uses the OSScreen interfaces, which are limited. To do anything more ambitious will need gx2. The approach of adding images as header files is also limited. I had to load the source code to GitHub a few files at a time due to the file size.
 
-I have extended Draw.c and .h to add a scrolling background function:
-bool drawBackground(unsigned int xmax, unsigned int ymax, unsigned int ImageP[ymax][xmax], unsigned int xpos, unsigned int ypos);
-xmax and ymax are the size of the image. 
-xpos and ypos are the position within the image to be displayed.
+I have extended Draw.c and .h to add a scrolling background function (drawBackground). I have also added a scaleImage function, which allows images to be drawn between 0% and 100% of full-size. 
 
-I have also added scaled image function.
-bool scaleImage(unsigned int xmax, unsigned int ymax, unsigned int ImageP[ymax][xmax], unsigned int xpos, unsigned int ypos, float pct);
-This can scale the image from 0% to 100%. If a percentage of more than 100% is passed in, the dsiplay is limited to 100%.
-
-The change to pass in the sizes this way allows images of different sizes to be processed. WARNING, however this approach means that code can be written that will go past the end of the data array passed.
+The draw functions have been updated so that the image sizes are pass parameters. This has the advantage that different size images can be processed. WARNING, however this approach means it is possible to write code to go off the end of the image data.
